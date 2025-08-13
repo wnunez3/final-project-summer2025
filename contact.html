@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Wirving Nunez">
+    <meta name="description" content="Any questions about accomodations or trip planning feel free to contact us.">
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Alta Verde | Contact</title>
+
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+     <!-- Font family  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+
+</head>
+<body>
+    <header>
+        <section class="navbar">
+            <h1><a href="index.html">Alta Verde</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Accommodations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </section> 
+        
+        <div class="hero-img">
+            <img src="images/swiss-valley.jpg" alt="view of the river leading into the forest and mountains in the background during early summer" width="1440" height="560">
+        </div>
+    </header>
+
+    <main>
+        <div class="contact-info"> 
+
+        <section class="contact-header-left">
+            <h2>Contact Us</h2>
+            <p>Please reach out to us with any questions or concerns. We are happy to help you plan your dream vacation with us!</p>
+            <img src="images/swiss-peak.jpg" alt="Swiss Peak view from the river." width="350" height="455">
+        </section>
+
+        
+
+            <form action="https://wp.zybooks.com/form-viewer.php" method="post">
+
+                <!-- user input -->
+                <label for="full-name">Full Name:</label>
+                <input type="text" id="full-name" name="full-name" required>
+
+                <label for="my-email">Email:</label>
+                <input type="email" id="my-email" name="my-email" required>
+
+                <label for="phone-number">Phone number:</label>
+                <input type="tel" id="phone-number" name="phone-number" required>
+
+                <!-- radio buttons -->
+                <fieldset>
+                    <legend>Preferred contact method:</legend>
+
+                        <input type="radio" id="contact-email" name="pref-contact" value="my-email" required>
+                        <label for="contact-email">Email</label>
+                        
+                        <input type="radio" id="contact-phone" name="pref-contact" value="phone-number" required>
+                        <label for="contact-phone">Phone</label>
+                </fieldset>
+
+                <!-- comments -->
+                <label for="comments">Comments:</label>
+                <textarea id="comments" name="comments" required></textarea>
+
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>Copyright &copy; 2025 - Alta Verde</p>
+        <p>This site is for educational purposes only</p>
+    </footer>
+</body>
+</html>
